@@ -1,1 +1,1 @@
-* [什么是 **EventBus**](./WhatIsEventBus.md)
+* [什么是 **EventBus**](./WhatIsEventBus)
